@@ -4,7 +4,7 @@ What started as a simple breadboard setup with a blinking LED transmitting text 
 exploration and consecutive improvments resulted in a prototype device capable of receiving text messages sent over Bluetooth via a
 specially written desktop application, translating it into morse code and transmitting the message in the form of consecutive light pulses using an integrated spotlight. This was my first experience with writing desktop GUI applications as well as the Microsoft Foundation Classes library
 ### Disclaimer:
-This is a legacy project developed around the year 2021, showcased for portfolio purposes. It represents a proof of concept, contains oudtated dependencies and is not intended for industrial deployment or distribution.
+This is a legacy project developed around the year 2021, showcased for portfolio purposes. It represents a proof of concept and is not intended for industrial deployment or distribution.
 ### Architecture
 The system consists of two environements communicating via the Bluetooth RFCOMM protocol
 1. __The transmitter :__ 

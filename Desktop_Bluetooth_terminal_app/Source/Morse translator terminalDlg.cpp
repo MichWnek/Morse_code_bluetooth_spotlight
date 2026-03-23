@@ -147,7 +147,7 @@ void CMorsetranslatorterminalDlg::OnCbnSelchangeCombo1()
 
 void CMorsetranslatorterminalDlg::OnReset()
 {
-	// TODO: Dodaj tutaj swój kod procedury obs³ugi powiadamiania kontrolki
+	// TODO: Dodaj tutaj swÃ³j kod procedury obsÂ³ugi powiadamiania kontrolki
 	Necessary_conversions Convert;
 	std::string resetMsg = "does not work yet";
 	if (DoingBthStuff.Sendover(resetMsg) != 0) {

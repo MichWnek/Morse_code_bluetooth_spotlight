@@ -21,7 +21,7 @@ _The receiver device with integrated spotlight_
 - Processing and incoming message consisted of checking the serial buffer for data, reading the first byte from the buffer, translating the message into morse code and transmitting the message
 - The millis() function was used for controlling the duration of light pulses, the relay switch was controlled via the control pins on the arduino microcontroller
 #### Transmitter
-![The transmitter application window](image.png)
+![The transmitter application window](Receiver_demo/Application_window.png)
 
 _The transtmitter application window_
 - The Bluetooth SPP functionality was implemented using the offical Bluetooth connection sample code from the msdn-code-gallery-microsoft repository. The code was modified for the purpose of forming a connection and sending text messages, this functionallity was also implemented as a class, which allowed easy integration with MFC message handlers.
